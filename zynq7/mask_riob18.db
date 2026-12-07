@@ -6,6 +6,7 @@ bit 38_10
 bit 38_12
 bit 38_14
 bit 38_16
+bit 38_18
 bit 38_20
 bit 38_22
 bit 38_24
@@ -16,12 +17,15 @@ bit 38_32
 bit 38_34
 bit 38_38
 bit 38_40
+bit 38_42
 bit 38_44
 bit 38_46
 bit 38_48
 bit 38_50
 bit 38_62
+bit 38_64
 bit 38_72
+bit 38_74
 bit 38_78
 bit 38_80
 bit 38_82
@@ -30,6 +34,10 @@ bit 38_88
 bit 38_92
 bit 38_94
 bit 38_96
+bit 39_109
+bit 39_53
+bit 39_63
+bit 39_85
 bit 38_104
 bit 38_114
 bit 38_124
