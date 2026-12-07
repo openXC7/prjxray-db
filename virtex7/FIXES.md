@@ -175,3 +175,9 @@ design that routes the INT_L pip in that word and has a STEPDOWN IOB:
 Fix: drop the two segbits entries and declare the feature bit-free in `ppips_liob18.db` (`always`), as is done for ZINV_D.  RIOB18 never
 carried it.  Checked on a VC707: a design that failed to assemble with this error now assembles, and boots through the open flow.
 `HCLK_IOI.STEPDOWN` is also `!00_127` and may need the same treatment if it collides.
+
+## LIOB18_SING / RIOB18_SING: IOB_Y0 rows moved into the tile
+The `DRIVE` rows of `IOB_Y0` (and LIOB18_SING's `OBUF_HP_BANK_GLUE`) had the bit numbers of the four-word IOB18 tile.
+A SING tile has two words, so they landed 64 bits higher: in the pad above.  An output on an `IO_25` pin got no drive,
+and the pad next to it was changed.  Now minus 64, like the tile's `PULLTYPE`, `SLEW` and `IN` rows.
+`IOB_Y0.LVDS.DRIVE.I_FIXED` is removed: a SING tile has one pad, so no differential pair.
