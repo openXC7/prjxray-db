@@ -153,6 +153,11 @@ corrupting "invalid word address".  picosoc now builds with only that one
 benign STEPDOWN warning.  This is a same-part architectural mirror, NOT a
 kintex7 transplant.
 
+## LVCMOS15.DRIVE.I12
+At 12 mA, LVCMOS15 has its own drive code; `LVCMOS15_LVCMOS18.DRIVE.I12_I16_I2_I4_I6_I8` is LVCMOS18's.  The row is
+kintex7's, and is what a Vivado bitstream of the VC707 has on C29, the DDR3 reset (IOB_Y1 of a RIOB18).  IOB_Y0, LIOB18
+and the SING tiles are by analogy.
+
 ## SLICEM DOUTMUX.MC31 spurious A5FFMUX bit  (2026-07-02)
 `CLBLM_{L,R}.SLICEM_X0.DOUTMUX.MC31` carried a spurious `30_10` — that bit is
 `A5FFMUX.IN_B` (fuzzer-specimen contamination).  A real Vivado SRL cascade
