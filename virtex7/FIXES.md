@@ -68,6 +68,11 @@ features as pseudo-pips makes fasm2frames emit no bits for them
 RIOI_SING entries added by symmetry (same alias structure), not HW-verified.
 Suspected same misalias issue for SING ILOGIC input features (not yet seen).
 
+**RIOI_SING since corrected**: there the pass-through does have bits, the regular RIOI ones in the tile's own two words
+(`OLOGIC_Y0` minus 64).  Vivado sets all three on every IO_0 and IO_25 output measured on xc7k160t and xc7z030, whose
+RIOI_SING is the same tile.  On the left, `LIOB18_SING.IOB_Y*.OBUF_HP_BANK_GLUE` is those same three bits, and a Vivado
+bitstream of the VC707 has them on AR35.
+
 ## 2026-06-11: targeted solve of 3 HCLK_CMT_L CK_IN <- MUX_CLK segbits
 
 Added to `segbits_hclk_cmt_l.db` (3 bits each):
@@ -120,6 +125,10 @@ transplants.  Audited via the per-bit `origin:` provenance; retired so far:
   (exhaustive frame search = zero correlation; kintex7/artix7 don't carry it
   as a bit either) — the transplant was wrong, not just incomplete.  Now
   declared bit-free via `<tile>.ILOGIC_Y{0,1}.ZINV_D always` in the IOI ppips.
+  **Since corrected**: it does have a bit, where kintex7 and zynq7 have it (`29_109` and `28_18`; in the `SING` tiles, `29_45`
+  and `28_18`).  Left clear, the input is inverted.  In a Vivado bitstream of the VC707 the only right-hand half that sets
+  it is E19, the one right-hand input with no register; the other right-hand and `SING` rows are by analogy with xc7k160t,
+  xc7z030 and xc7z035, where Vivado sets them on every such input measured.
 - `035b-iob-iserdes` (156 bits): replaced by fuzzers/035b-iob18-iserdes
   (IOB18 ISERDESE2, L+R).  Real ISERDES taxonomy
   (MEMORY/NETWORKING/OVERSAMPLE x rate x width, MODE, DYN_*, IN_USE).
