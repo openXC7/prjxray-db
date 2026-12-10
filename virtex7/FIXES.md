@@ -68,6 +68,11 @@ features as pseudo-pips makes fasm2frames emit no bits for them
 RIOI_SING entries added by symmetry (same alias structure), not HW-verified.
 Suspected same misalias issue for SING ILOGIC input features (not yet seen).
 
+**RIOI_SING since corrected**: there the pass-through does have bits, the regular RIOI ones in the tile's own two words
+(`OLOGIC_Y0` minus 64).  Vivado sets all three on every IO_0 and IO_25 output measured on xc7k160t and xc7z030, whose
+RIOI_SING is the same tile.  On the left, `LIOB18_SING.IOB_Y*.OBUF_HP_BANK_GLUE` is those same three bits, and a Vivado
+bitstream of the VC707 has them on AR35.
+
 ## 2026-06-11: targeted solve of 3 HCLK_CMT_L CK_IN <- MUX_CLK segbits
 
 Added to `segbits_hclk_cmt_l.db` (3 bits each):
@@ -120,6 +125,10 @@ transplants.  Audited via the per-bit `origin:` provenance; retired so far:
   (exhaustive frame search = zero correlation; kintex7/artix7 don't carry it
   as a bit either) — the transplant was wrong, not just incomplete.  Now
   declared bit-free via `<tile>.ILOGIC_Y{0,1}.ZINV_D always` in the IOI ppips.
+  **Since corrected**: it does have a bit, where kintex7 and zynq7 have it (`29_109` and `28_18`; in the `SING` tiles, `29_45`
+  and `28_18`).  Left clear, the input is inverted.  In a Vivado bitstream of the VC707 the only right-hand half that sets
+  it is E19, the one right-hand input with no register; the other right-hand and `SING` rows are by analogy with xc7k160t,
+  xc7z030 and xc7z035, where Vivado sets them on every such input measured.
 - `035b-iob-iserdes` (156 bits): replaced by fuzzers/035b-iob18-iserdes
   (IOB18 ISERDESE2, L+R).  Real ISERDES taxonomy
   (MEMORY/NETWORKING/OVERSAMPLE x rate x width, MODE, DYN_*, IN_USE).
@@ -153,6 +162,11 @@ corrupting "invalid word address".  picosoc now builds with only that one
 benign STEPDOWN warning.  This is a same-part architectural mirror, NOT a
 kintex7 transplant.
 
+## LVCMOS15.DRIVE.I12
+At 12 mA, LVCMOS15 has its own drive code; `LVCMOS15_LVCMOS18.DRIVE.I12_I16_I2_I4_I6_I8` is LVCMOS18's.  The row is
+kintex7's, and is what a Vivado bitstream of the VC707 has on C29, the DDR3 reset (IOB_Y1 of a RIOB18).  IOB_Y0, LIOB18
+and the SING tiles are by analogy.
+
 ## SLICEM DOUTMUX.MC31 spurious A5FFMUX bit  (2026-07-02)
 `CLBLM_{L,R}.SLICEM_X0.DOUTMUX.MC31` carried a spurious `30_10` — that bit is
 `A5FFMUX.IN_B` (fuzzer-specimen contamination).  A real Vivado SRL cascade
@@ -175,3 +189,9 @@ design that routes the INT_L pip in that word and has a STEPDOWN IOB:
 Fix: drop the two segbits entries and declare the feature bit-free in `ppips_liob18.db` (`always`), as is done for ZINV_D.  RIOB18 never
 carried it.  Checked on a VC707: a design that failed to assemble with this error now assembles, and boots through the open flow.
 `HCLK_IOI.STEPDOWN` is also `!00_127` and may need the same treatment if it collides.
+
+## LIOB18_SING / RIOB18_SING: IOB_Y0 rows moved into the tile
+The `DRIVE` rows of `IOB_Y0` (and LIOB18_SING's `OBUF_HP_BANK_GLUE`) had the bit numbers of the four-word IOB18 tile.
+A SING tile has two words, so they landed 64 bits higher: in the pad above.  An output on an `IO_25` pin got no drive,
+and the pad next to it was changed.  Now minus 64, like the tile's `PULLTYPE`, `SLEW` and `IN` rows.
+`IOB_Y0.LVDS.DRIVE.I_FIXED` is removed: a SING tile has one pad, so no differential pair.
