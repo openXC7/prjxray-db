@@ -272968,6 +272968,10 @@
             [
                 "MMCM_CLK_FREQ_BB_NS3",
                 "MMCM_CLK_FREQBB_REBUFOUT3"
+            ],
+            [
+                "CMT_MMCM_DQS_TO_PHASERA",
+                "CMT_PHASER_DOWN_DQS_TO_PHASER_A"
             ]
         ]
     },
@@ -286176,6 +286180,10 @@
             [
                 "PLL_CLK_FREQBB_REBUFOUT3",
                 "PLL_CLK_FREQ_BB3_NS"
+            ],
+            [
+                "CMT_PHASER_UP_DQS_TO_PHASER_D",
+                "CMT_PLL_DQS_TO_PHASER_D"
             ]
         ]
     },
@@ -299416,6 +299424,10 @@
             [
                 "MMCM_CLK_FREQ_BB_NS3",
                 "MMCM_CLK_FREQBB_REBUFOUT3"
+            ],
+            [
+                "CMT_MMCM_DQS_TO_PHASERA",
+                "CMT_PHASER_DOWN_DQS_TO_PHASER_A"
             ]
         ]
     },
@@ -312664,6 +312676,10 @@
             [
                 "PLL_CLK_FREQBB_REBUFOUT3",
                 "PLL_CLK_FREQ_BB3_NS"
+            ],
+            [
+                "CMT_PHASER_UP_DQS_TO_PHASER_D",
+                "CMT_PLL_DQS_TO_PHASER_D"
             ]
         ]
     },
@@ -401408,6 +401424,14 @@
             [
                 "IOI_TBYTEIN",
                 "IOI_TBYTEIN"
+            ],
+            [
+                "LIOI_I2GCLK_BOT1",
+                "LIOI_I2GCLK_TOP0"
+            ],
+            [
+                "LIOI_I2GCLK_TOP0",
+                "LIOI_I2GCLK_TOP1"
             ]
         ]
     },
@@ -401596,6 +401620,14 @@
             [
                 "IOI_TBYTEIN",
                 "IOI_TBYTEIN_TERM"
+            ],
+            [
+                "LIOI_I2GCLK_BOT1",
+                "LIOI_I2GCLK_TOP0"
+            ],
+            [
+                "LIOI_I2GCLK_TOP0",
+                "LIOI_I2GCLK_TOP1"
             ]
         ]
     },
@@ -402749,6 +402781,26 @@
     },
     {
         "grid_deltas": [
+            0,
+            2
+        ],
+        "tile_types": [
+            "LIOI3_TBYTESRC",
+            "LIOI3"
+        ],
+        "wire_pairs": [
+            [
+                "LIOI_I2GCLK_BOT1",
+                "LIOI_I2GCLK_TOP0"
+            ],
+            [
+                "LIOI_I2GCLK_TOP0",
+                "LIOI_I2GCLK_TOP1"
+            ]
+        ]
+    },
+    {
+        "grid_deltas": [
             1,
             -1
         ],
@@ -403504,6 +403556,26 @@
             [
                 "LIOI_I2GCLK_TOP0",
                 "L_TERM_INT_DQS_IOTOPHASER"
+            ]
+        ]
+    },
+    {
+        "grid_deltas": [
+            0,
+            2
+        ],
+        "tile_types": [
+            "LIOI3_TBYTETERM",
+            "LIOI3"
+        ],
+        "wire_pairs": [
+            [
+                "LIOI_I2GCLK_BOT1",
+                "LIOI_I2GCLK_TOP0"
+            ],
+            [
+                "LIOI_I2GCLK_TOP0",
+                "LIOI_I2GCLK_TOP1"
             ]
         ]
     },
@@ -470988,6 +471060,14 @@
             [
                 "IOI_TBYTEIN",
                 "IOI_TBYTEIN"
+            ],
+            [
+                "RIOI_I2GCLK_BOT1",
+                "RIOI_I2GCLK_TOP0"
+            ],
+            [
+                "RIOI_I2GCLK_TOP0",
+                "RIOI_I2GCLK_TOP1"
             ]
         ]
     },
@@ -471176,6 +471256,14 @@
             [
                 "IOI_TBYTEIN",
                 "IOI_TBYTEIN_TERM"
+            ],
+            [
+                "RIOI_I2GCLK_BOT1",
+                "RIOI_I2GCLK_TOP0"
+            ],
+            [
+                "RIOI_I2GCLK_TOP0",
+                "RIOI_I2GCLK_TOP1"
             ]
         ]
     },
@@ -472329,6 +472417,26 @@
     },
     {
         "grid_deltas": [
+            0,
+            2
+        ],
+        "tile_types": [
+            "RIOI3_TBYTESRC",
+            "RIOI3"
+        ],
+        "wire_pairs": [
+            [
+                "RIOI_I2GCLK_BOT1",
+                "RIOI_I2GCLK_TOP0"
+            ],
+            [
+                "RIOI_I2GCLK_TOP0",
+                "RIOI_I2GCLK_TOP1"
+            ]
+        ]
+    },
+    {
+        "grid_deltas": [
             -1,
             -1
         ],
@@ -473084,6 +473192,26 @@
             [
                 "RIOI_I2GCLK_TOP0",
                 "L_TERM_INT_DQS_IOTOPHASER"
+            ]
+        ]
+    },
+    {
+        "grid_deltas": [
+            0,
+            2
+        ],
+        "tile_types": [
+            "RIOI3_TBYTETERM",
+            "RIOI3"
+        ],
+        "wire_pairs": [
+            [
+                "RIOI_I2GCLK_BOT1",
+                "RIOI_I2GCLK_TOP0"
+            ],
+            [
+                "RIOI_I2GCLK_TOP0",
+                "RIOI_I2GCLK_TOP1"
             ]
         ]
     },
