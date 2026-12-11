@@ -149385,6 +149385,146 @@
     },
     {
         "grid_deltas": [
+            0,
+            1
+        ],
+        "tile_types": [
+            "CLK_PMV",
+            "CLK_TERM"
+        ],
+        "wire_pairs": [
+            [
+                "CLK_PMV_R_CK_GCLK0",
+                "CLK_TERM_R_GCLK0"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK1",
+                "CLK_TERM_R_GCLK1"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK2",
+                "CLK_TERM_R_GCLK2"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK3",
+                "CLK_TERM_R_GCLK3"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK4",
+                "CLK_TERM_R_GCLK4"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK5",
+                "CLK_TERM_R_GCLK5"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK6",
+                "CLK_TERM_R_GCLK6"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK7",
+                "CLK_TERM_R_GCLK7"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK8",
+                "CLK_TERM_R_GCLK8"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK9",
+                "CLK_TERM_R_GCLK9"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK10",
+                "CLK_TERM_R_GCLK10"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK11",
+                "CLK_TERM_R_GCLK11"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK12",
+                "CLK_TERM_R_GCLK12"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK13",
+                "CLK_TERM_R_GCLK13"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK14",
+                "CLK_TERM_R_GCLK14"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK15",
+                "CLK_TERM_R_GCLK15"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK16",
+                "CLK_TERM_R_GCLK16"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK17",
+                "CLK_TERM_R_GCLK17"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK18",
+                "CLK_TERM_R_GCLK18"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK19",
+                "CLK_TERM_R_GCLK19"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK20",
+                "CLK_TERM_R_GCLK20"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK21",
+                "CLK_TERM_R_GCLK21"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK22",
+                "CLK_TERM_R_GCLK22"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK23",
+                "CLK_TERM_R_GCLK23"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK24",
+                "CLK_TERM_R_GCLK24"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK25",
+                "CLK_TERM_R_GCLK25"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK26",
+                "CLK_TERM_R_GCLK26"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK27",
+                "CLK_TERM_R_GCLK27"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK28",
+                "CLK_TERM_R_GCLK28"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK29",
+                "CLK_TERM_R_GCLK29"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK30",
+                "CLK_TERM_R_GCLK30"
+            ],
+            [
+                "CLK_PMV_R_CK_GCLK31",
+                "CLK_TERM_R_GCLK31"
+            ]
+        ]
+    },
+    {
+        "grid_deltas": [
             -1,
             -6
         ],
@@ -150948,6 +151088,14 @@
             [
                 "CLK_PMV_WW4END3_5",
                 "INT_INTERFACE_WW4END3"
+            ],
+            [
+                "CLK_PMV_MONITOR_N_5",
+                "INT_INTERFACE_MONITOR_N"
+            ],
+            [
+                "CLK_PMV_MONITOR_P_5",
+                "INT_INTERFACE_MONITOR_P"
             ]
         ]
     },
@@ -152528,6 +152676,14 @@
             [
                 "CLK_PMV_WW4END3_3",
                 "INT_INTERFACE_WW4END3"
+            ],
+            [
+                "CLK_PMV_MONITOR_N_3",
+                "INT_INTERFACE_MONITOR_N"
+            ],
+            [
+                "CLK_PMV_MONITOR_P_3",
+                "INT_INTERFACE_MONITOR_P"
             ]
         ]
     },
@@ -154096,6 +154252,14 @@
             [
                 "CLK_PMV_WW4END3_1",
                 "INT_INTERFACE_WW4END3"
+            ],
+            [
+                "CLK_PMV_MONITOR_N_1",
+                "INT_INTERFACE_MONITOR_N"
+            ],
+            [
+                "CLK_PMV_MONITOR_P_1",
+                "INT_INTERFACE_MONITOR_P"
             ]
         ]
     },
@@ -155908,6 +156072,14 @@
             [
                 "CLK_PMV_WW4END3_5",
                 "VBRK_WW4END3"
+            ],
+            [
+                "CLK_PMV_MONITOR_N_5",
+                "VBRK_MONITOR_N"
+            ],
+            [
+                "CLK_PMV_MONITOR_P_5",
+                "VBRK_MONITOR_P"
             ]
         ]
     },
@@ -156932,6 +157104,14 @@
             [
                 "CLK_PMV_WW4END3_3",
                 "VBRK_WW4END3"
+            ],
+            [
+                "CLK_PMV_MONITOR_N_3",
+                "VBRK_MONITOR_N"
+            ],
+            [
+                "CLK_PMV_MONITOR_P_3",
+                "VBRK_MONITOR_P"
             ]
         ]
     },
@@ -157956,6 +158136,14 @@
             [
                 "CLK_PMV_WW4END3_1",
                 "VBRK_WW4END3"
+            ],
+            [
+                "CLK_PMV_MONITOR_N_1",
+                "VBRK_MONITOR_N"
+            ],
+            [
+                "CLK_PMV_MONITOR_P_1",
+                "VBRK_MONITOR_P"
             ]
         ]
     },
@@ -292316,6 +292504,34 @@
             [
                 "CMT_TOP_WW4END3_0",
                 "VBRK_WW4END3"
+            ]
+        ]
+    },
+    {
+        "grid_deltas": [
+            0,
+            -8
+        ],
+        "tile_types": [
+            "CMT_TOP_L_UPPER_T",
+            "TERM_CMT"
+        ],
+        "wire_pairs": [
+            [
+                "PLL_CLK_FREQ_BB_BUFOUT_NS0",
+                "TERM_CMT_FREQ_REF_NS0"
+            ],
+            [
+                "PLL_CLK_FREQ_BB_BUFOUT_NS1",
+                "TERM_CMT_FREQ_REF_NS1"
+            ],
+            [
+                "PLL_CLK_FREQ_BB_BUFOUT_NS2",
+                "TERM_CMT_FREQ_REF_NS2"
+            ],
+            [
+                "PLL_CLK_FREQ_BB_BUFOUT_NS3",
+                "TERM_CMT_FREQ_REF_NS3"
             ]
         ]
     },
