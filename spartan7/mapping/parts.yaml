@@ -30,6 +30,54 @@ xc7s100fgga676-2:
   device: xc7s100
   package: fgga676
   speedgrade: '2'
+xc7s15cpga196-1:
+  device: xc7s15
+  package: cpga196
+  speedgrade: '1'
+xc7s15cpga196-1IL:
+  device: xc7s15
+  package: cpga196
+  speedgrade: 1IL
+xc7s15cpga196-1Q:
+  device: xc7s15
+  package: cpga196
+  speedgrade: 1Q
+xc7s15cpga196-2:
+  device: xc7s15
+  package: cpga196
+  speedgrade: '2'
+xc7s15csga225-1:
+  device: xc7s15
+  package: csga225
+  speedgrade: '1'
+xc7s15csga225-1IL:
+  device: xc7s15
+  package: csga225
+  speedgrade: 1IL
+xc7s15csga225-1Q:
+  device: xc7s15
+  package: csga225
+  speedgrade: 1Q
+xc7s15csga225-2:
+  device: xc7s15
+  package: csga225
+  speedgrade: '2'
+xc7s15ftgb196-1:
+  device: xc7s15
+  package: ftgb196
+  speedgrade: '1'
+xc7s15ftgb196-1IL:
+  device: xc7s15
+  package: ftgb196
+  speedgrade: 1IL
+xc7s15ftgb196-1Q:
+  device: xc7s15
+  package: ftgb196
+  speedgrade: 1Q
+xc7s15ftgb196-2:
+  device: xc7s15
+  package: ftgb196
+  speedgrade: '2'
 xc7s25csga225-1:
   device: xc7s25
   package: csga225
@@ -124,6 +172,54 @@ xc7s50ftgb196-1Q:
   speedgrade: 1Q
 xc7s50ftgb196-2:
   device: xc7s50
+  package: ftgb196
+  speedgrade: '2'
+xc7s6cpga196-1:
+  device: xc7s6
+  package: cpga196
+  speedgrade: '1'
+xc7s6cpga196-1IL:
+  device: xc7s6
+  package: cpga196
+  speedgrade: 1IL
+xc7s6cpga196-1Q:
+  device: xc7s6
+  package: cpga196
+  speedgrade: 1Q
+xc7s6cpga196-2:
+  device: xc7s6
+  package: cpga196
+  speedgrade: '2'
+xc7s6csga225-1:
+  device: xc7s6
+  package: csga225
+  speedgrade: '1'
+xc7s6csga225-1IL:
+  device: xc7s6
+  package: csga225
+  speedgrade: 1IL
+xc7s6csga225-1Q:
+  device: xc7s6
+  package: csga225
+  speedgrade: 1Q
+xc7s6csga225-2:
+  device: xc7s6
+  package: csga225
+  speedgrade: '2'
+xc7s6ftgb196-1:
+  device: xc7s6
+  package: ftgb196
+  speedgrade: '1'
+xc7s6ftgb196-1IL:
+  device: xc7s6
+  package: ftgb196
+  speedgrade: 1IL
+xc7s6ftgb196-1Q:
+  device: xc7s6
+  package: ftgb196
+  speedgrade: 1Q
+xc7s6ftgb196-2:
+  device: xc7s6
   package: ftgb196
   speedgrade: '2'
 xc7s75fgga484-1:
