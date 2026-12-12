@@ -401622,10 +401622,6 @@
                 "IOI_TBYTEIN_TERM"
             ],
             [
-                "LIOI_I2GCLK_BOT1",
-                "LIOI_I2GCLK_TOP0"
-            ],
-            [
                 "LIOI_I2GCLK_TOP0",
                 "LIOI_I2GCLK_TOP1"
             ]
@@ -403572,10 +403568,6 @@
             [
                 "LIOI_I2GCLK_BOT1",
                 "LIOI_I2GCLK_TOP0"
-            ],
-            [
-                "LIOI_I2GCLK_TOP0",
-                "LIOI_I2GCLK_TOP1"
             ]
         ]
     },
@@ -471258,10 +471250,6 @@
                 "IOI_TBYTEIN_TERM"
             ],
             [
-                "RIOI_I2GCLK_BOT1",
-                "RIOI_I2GCLK_TOP0"
-            ],
-            [
                 "RIOI_I2GCLK_TOP0",
                 "RIOI_I2GCLK_TOP1"
             ]
@@ -473208,10 +473196,6 @@
             [
                 "RIOI_I2GCLK_BOT1",
                 "RIOI_I2GCLK_TOP0"
-            ],
-            [
-                "RIOI_I2GCLK_TOP0",
-                "RIOI_I2GCLK_TOP1"
             ]
         ]
     },
