@@ -11,6 +11,10 @@ on:
 #   - GIT_COMMITTER_NAME="SymbiYosys Travis Bot"
 #   - GIT_COMMITTER_EMAIL="nobody@nowhere.com"
 
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
 jobs:
 
   Build-GitHub-Pages:
