@@ -555697,7 +555697,14 @@
         "type": "CMT_TOP_L_LOWER_B"
     },
     "CMT_TOP_L_LOWER_T_X228Y18": {
-        "bits": {},
+        "bits": {
+            "CLB_IO_CLK": {
+                "baseaddr": "0x00442F00",
+                "frames": 30,
+                "offset": 27,
+                "words": 19
+            }
+        },
         "clock_region": "X1Y0",
         "grid_x": 228,
         "grid_y": 346,
@@ -555712,7 +555719,14 @@
         "type": "CMT_TOP_L_LOWER_T"
     },
     "CMT_TOP_L_LOWER_T_X228Y70": {
-        "bits": {},
+        "bits": {
+            "CLB_IO_CLK": {
+                "baseaddr": "0x00422F00",
+                "frames": 30,
+                "offset": 27,
+                "words": 19
+            }
+        },
         "clock_region": "X1Y1",
         "grid_x": 228,
         "grid_y": 294,
@@ -555727,7 +555741,14 @@
         "type": "CMT_TOP_L_LOWER_T"
     },
     "CMT_TOP_L_LOWER_T_X228Y122": {
-        "bits": {},
+        "bits": {
+            "CLB_IO_CLK": {
+                "baseaddr": "0x00402F00",
+                "frames": 30,
+                "offset": 27,
+                "words": 19
+            }
+        },
         "clock_region": "X1Y2",
         "grid_x": 228,
         "grid_y": 242,
@@ -555742,7 +555763,14 @@
         "type": "CMT_TOP_L_LOWER_T"
     },
     "CMT_TOP_L_UPPER_B_X228Y31": {
-        "bits": {},
+        "bits": {
+            "CLB_IO_CLK": {
+                "baseaddr": "0x00442F00",
+                "frames": 30,
+                "offset": 55,
+                "words": 19
+            }
+        },
         "clock_region": "X1Y0",
         "grid_x": 228,
         "grid_y": 333,
@@ -555759,7 +555787,14 @@
         "type": "CMT_TOP_L_UPPER_B"
     },
     "CMT_TOP_L_UPPER_B_X228Y83": {
-        "bits": {},
+        "bits": {
+            "CLB_IO_CLK": {
+                "baseaddr": "0x00422F00",
+                "frames": 30,
+                "offset": 55,
+                "words": 19
+            }
+        },
         "clock_region": "X1Y1",
         "grid_x": 228,
         "grid_y": 281,
@@ -555776,7 +555811,14 @@
         "type": "CMT_TOP_L_UPPER_B"
     },
     "CMT_TOP_L_UPPER_B_X228Y135": {
-        "bits": {},
+        "bits": {
+            "CLB_IO_CLK": {
+                "baseaddr": "0x00402F00",
+                "frames": 30,
+                "offset": 55,
+                "words": 19
+            }
+        },
         "clock_region": "X1Y2",
         "grid_x": 228,
         "grid_y": 229,
@@ -555983,7 +556025,14 @@
         "type": "CMT_TOP_R_LOWER_B"
     },
     "CMT_TOP_R_LOWER_T_X8Y18": {
-        "bits": {},
+        "bits": {
+            "CLB_IO_CLK": {
+                "baseaddr": "0x00440080",
+                "frames": 30,
+                "offset": 27,
+                "words": 19
+            }
+        },
         "clock_region": "X0Y0",
         "grid_x": 8,
         "grid_y": 346,
@@ -555998,7 +556047,14 @@
         "type": "CMT_TOP_R_LOWER_T"
     },
     "CMT_TOP_R_LOWER_T_X8Y70": {
-        "bits": {},
+        "bits": {
+            "CLB_IO_CLK": {
+                "baseaddr": "0x00420080",
+                "frames": 30,
+                "offset": 27,
+                "words": 19
+            }
+        },
         "clock_region": "X0Y1",
         "grid_x": 8,
         "grid_y": 294,
@@ -556013,7 +556069,14 @@
         "type": "CMT_TOP_R_LOWER_T"
     },
     "CMT_TOP_R_LOWER_T_X8Y122": {
-        "bits": {},
+        "bits": {
+            "CLB_IO_CLK": {
+                "baseaddr": "0x00400080",
+                "frames": 30,
+                "offset": 27,
+                "words": 19
+            }
+        },
         "clock_region": "X0Y2",
         "grid_x": 8,
         "grid_y": 242,
@@ -556028,7 +556091,14 @@
         "type": "CMT_TOP_R_LOWER_T"
     },
     "CMT_TOP_R_LOWER_T_X8Y174": {
-        "bits": {},
+        "bits": {
+            "CLB_IO_CLK": {
+                "baseaddr": "0x00000080",
+                "frames": 30,
+                "offset": 27,
+                "words": 19
+            }
+        },
         "clock_region": "X0Y3",
         "grid_x": 8,
         "grid_y": 190,
@@ -556043,7 +556113,14 @@
         "type": "CMT_TOP_R_LOWER_T"
     },
     "CMT_TOP_R_LOWER_T_X8Y226": {
-        "bits": {},
+        "bits": {
+            "CLB_IO_CLK": {
+                "baseaddr": "0x00020080",
+                "frames": 30,
+                "offset": 27,
+                "words": 19
+            }
+        },
         "clock_region": "X0Y4",
         "grid_x": 8,
         "grid_y": 138,
@@ -556058,7 +556135,14 @@
         "type": "CMT_TOP_R_LOWER_T"
     },
     "CMT_TOP_R_LOWER_T_X8Y278": {
-        "bits": {},
+        "bits": {
+            "CLB_IO_CLK": {
+                "baseaddr": "0x00040080",
+                "frames": 30,
+                "offset": 27,
+                "words": 19
+            }
+        },
         "clock_region": "X0Y5",
         "grid_x": 8,
         "grid_y": 86,
@@ -556073,7 +556157,14 @@
         "type": "CMT_TOP_R_LOWER_T"
     },
     "CMT_TOP_R_LOWER_T_X8Y330": {
-        "bits": {},
+        "bits": {
+            "CLB_IO_CLK": {
+                "baseaddr": "0x00060080",
+                "frames": 30,
+                "offset": 27,
+                "words": 19
+            }
+        },
         "clock_region": "X0Y6",
         "grid_x": 8,
         "grid_y": 34,
@@ -556088,7 +556179,14 @@
         "type": "CMT_TOP_R_LOWER_T"
     },
     "CMT_TOP_R_UPPER_B_X8Y31": {
-        "bits": {},
+        "bits": {
+            "CLB_IO_CLK": {
+                "baseaddr": "0x00440080",
+                "frames": 30,
+                "offset": 55,
+                "words": 19
+            }
+        },
         "clock_region": "X0Y0",
         "grid_x": 8,
         "grid_y": 333,
@@ -556105,7 +556203,14 @@
         "type": "CMT_TOP_R_UPPER_B"
     },
     "CMT_TOP_R_UPPER_B_X8Y83": {
-        "bits": {},
+        "bits": {
+            "CLB_IO_CLK": {
+                "baseaddr": "0x00420080",
+                "frames": 30,
+                "offset": 55,
+                "words": 19
+            }
+        },
         "clock_region": "X0Y1",
         "grid_x": 8,
         "grid_y": 281,
@@ -556122,7 +556227,14 @@
         "type": "CMT_TOP_R_UPPER_B"
     },
     "CMT_TOP_R_UPPER_B_X8Y135": {
-        "bits": {},
+        "bits": {
+            "CLB_IO_CLK": {
+                "baseaddr": "0x00400080",
+                "frames": 30,
+                "offset": 55,
+                "words": 19
+            }
+        },
         "clock_region": "X0Y2",
         "grid_x": 8,
         "grid_y": 229,
@@ -556139,7 +556251,14 @@
         "type": "CMT_TOP_R_UPPER_B"
     },
     "CMT_TOP_R_UPPER_B_X8Y187": {
-        "bits": {},
+        "bits": {
+            "CLB_IO_CLK": {
+                "baseaddr": "0x00000080",
+                "frames": 30,
+                "offset": 55,
+                "words": 19
+            }
+        },
         "clock_region": "X0Y3",
         "grid_x": 8,
         "grid_y": 177,
@@ -556156,7 +556275,14 @@
         "type": "CMT_TOP_R_UPPER_B"
     },
     "CMT_TOP_R_UPPER_B_X8Y239": {
-        "bits": {},
+        "bits": {
+            "CLB_IO_CLK": {
+                "baseaddr": "0x00020080",
+                "frames": 30,
+                "offset": 55,
+                "words": 19
+            }
+        },
         "clock_region": "X0Y4",
         "grid_x": 8,
         "grid_y": 125,
@@ -556173,7 +556299,14 @@
         "type": "CMT_TOP_R_UPPER_B"
     },
     "CMT_TOP_R_UPPER_B_X8Y291": {
-        "bits": {},
+        "bits": {
+            "CLB_IO_CLK": {
+                "baseaddr": "0x00040080",
+                "frames": 30,
+                "offset": 55,
+                "words": 19
+            }
+        },
         "clock_region": "X0Y5",
         "grid_x": 8,
         "grid_y": 73,
@@ -556190,7 +556323,14 @@
         "type": "CMT_TOP_R_UPPER_B"
     },
     "CMT_TOP_R_UPPER_B_X8Y343": {
-        "bits": {},
+        "bits": {
+            "CLB_IO_CLK": {
+                "baseaddr": "0x00060080",
+                "frames": 30,
+                "offset": 55,
+                "words": 19
+            }
+        },
         "clock_region": "X0Y6",
         "grid_x": 8,
         "grid_y": 21,
